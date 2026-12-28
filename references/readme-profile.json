@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 189｜Double-frame Matchbox Label Vignette: lays a photo out like an old matchbox sleeve or packaging label — an outer frame for the whole label, an inner frame for the main panel and a narrow side column cut off to one side — and places a small spot illustration of the photo's most story-like subject relationship in the middle or slightly low in the main panel, drawn with colour blocks, outlines and a little texture. Paper colour is the largest area; grey-blue or navy carries structure, grey-green or pine green the main shapes, and only a tiny touch of amber or ochre, with slight ink unevenness and grain. Small letterpress-style words run along the side column, frames or whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-189 or asks for vintage label, matchbox, spot-colour print or framed vignette illustration from a photo.",
-  "short_description": "双框侧栏火柴盒小景：把照片画成旧火柴盒标签里的一幅小插图，双层边框加窄侧栏，限定专色",
+  "short_description": "双线窄侧栏·专色套印·旧铁盒标贴：把照片画成旧火柴盒标签里的一幅小插图，双层边框加窄侧栏，限定专色",
   "zh-CN": {
-    "name": "双框侧栏火柴盒小景",
+    "name": "双线窄侧栏·专色套印·旧铁盒标贴",
+    "old_name": "双框侧栏火柴盒小景",
+    "open": "粗粝发黄的旧纸上，油墨压出斑驳的细孔，再用双层细框切出窄边栏，日常就被印成了一张旧贴签。",
+    "points": [
+      {
+        "title": "停在半空的冲劲",
+        "text": "女孩踩着滑板跃到半空，长发往后甩成了细线。橘黄球鞋悬在楼房剪影上方，地面扫出几道斜拉的藏蓝影线。影线就这么斜着往前拽，停住的跳跃看着还像在滑。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "裙摆薄得透出纸",
+        "text": "毛衣边上的淡粉油墨印得很薄，米白的纸底直接就透了出来。天台放鸽那张，裙摆顺着纸底扫上灰蓝，鸽子却印得更满更实。裙子少上墨，看着又轻又松，头顶那群鸽子就先跳进眼里。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "颜色得先分好工，深墨用来托底，只留一点暖色抢眼。细框、铅字和轮廓都用深蓝或墨绿，暖黄或砖红就留给球鞋、车灯。深墨把骨架兜住了，暖色自然就跳出来。",
+    "trick_prompt": "米黄旧纸底，双层细框切出窄边栏；主体用深蓝或墨绿印小版画，边缘斑驳露纸，局部点暖黄或砖红，边栏排铅字。",
+    "when": "日常抓拍里动作清楚的照片，带点亮色小物件更好：遛狗、放鸽或者洗菜。",
     "tagline": "把照片画成旧火柴盒标签里的一幅小插图，外有双层边框和一条窄侧栏。",
     "look": "下方像一张旧火柴盒封套或包装标签：外框围出完整标签，内框划出主画面，一侧切出一条窄窄的侧栏。主画面中部或略偏下放一幅小插图，只画最有故事的主体关系，用色块、轮廓和少量纹理表达，像旧书封里的一个小场景。纸色占最大面积，灰蓝、藏蓝勾结构，灰绿、松针绿做主体，只在极小处用一点琥珀黄或赭黄，带轻微油墨不均和颗粒。文字是细小的活版铅字感字体，沿侧栏、边框或留白排布。",
     "traits": ["双层边框", "侧栏分区", "小幅插图", "限定专色", "旧印刷感"],
