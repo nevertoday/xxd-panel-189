@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 189｜Double-frame Matchbox Label Vignette
+# XXD Panel 189｜Double-Line Side Panel · Spot-Colour Overprint · Old Tin Label
 
 **Draws a photo as a small illustration on an old matchbox label, with double frames and a narrow side column.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+On rough, yellowed paper, the ink leaves a mottled pattern of tiny gaps. A double-line frame cuts out a narrow side panel, turning an everyday moment into an old label.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A jump held in midair"><br><strong>A jump held in midair</strong><br>In the skateboard picture, the person leaps into the air on the board, long hair streaming back in fine lines. Orange trainers hang above the building silhouettes, while a few slanting navy hatching lines sweep across the ground. The lines draw the eye forward, so the frozen jump still feels as if it's gliding.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="A skirt so thin the paper shows"><br><strong>A skirt so thin the paper shows</strong><br>The pale pink ink beside the jumper is printed lightly, letting the warm ivory paper show through. In the rooftop pigeon picture, the skirt picks up grey-blue against the ivory paper, while the pigeons are printed fuller and darker. With less ink on the skirt, it looks light and loose, and the flock above catches your eye first.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Give each colour a job. Use dark ink to anchor the design, and keep a little warm colour for accents. Set the fine frames, type and outlines in deep blue or dark green; save warm yellow or brick red for the trainers and car lights. The dark ink holds the structure together, so the warm colour naturally stands out.
+
+Copy this line:
+
+> Warm ivory aged-paper background, double-line frame forming a narrow side panel; print the main subject as a small dark-blue or dark-green print, with mottled ink edges that let the paper show through; add small accents of warm yellow or brick red, and set letterpress type in the side panel.
+
+**When to use it:** Use this for everyday snapshots with clear action. A small bright detail helps: walking a dog, releasing pigeons, or washing vegetables.
+
+**Formerly:** Double-frame Matchbox Label Vignette<br>**Keywords:** Double frame · Side column · Small vignette · Limited spot colour · Vintage print
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 189 prompt.
 
-- **What it looks like:** The design reads like an old matchbox sleeve or packaging label: an outer frame encloses the whole label, an inner frame marks the main panel, and a narrow side column is cut off to one side. A small illustration sits in the middle of the main panel or slightly below, showing only the subject relationship with the most story in it, told with colour blocks, outlines and a little texture, like a small scene on an old book cover. Paper colour takes the most space; grey-blue or navy draws the structure, grey-green or pine green fills the main shapes, and only a tiny touch of amber or ochre appears, with slight ink unevenness and grain. Text is small, letterpress-style type running along the side column, the frames or the whitespace.
-- **Keywords:** Double frame · Side column · Small vignette · Limited spot colour · Vintage print
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

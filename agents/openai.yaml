@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 189"
   short_description: "双线窄侧栏·专色套印·旧铁盒标贴：把照片画成旧火柴盒标签里的一幅小插图，双层边框加窄侧栏，限定专色"
-  default_prompt: "Use $xxd-panel-189 to turn my photo into Double-frame Matchbox Label Vignette artwork."
+  default_prompt: "Use $xxd-panel-189 to turn my photo into Double-Line Side Panel artwork."
